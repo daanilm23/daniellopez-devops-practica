@@ -1,0 +1,20 @@
+# Control de versiones
+.git
+.gitignore
+
+# Entornos virtuales
+venv/
+.venv/
+
+# Cachés de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuración de IDEs
+.vscode/
+.idea/
+
+# Otros ficheros innecesarios
+*.log
+.env
